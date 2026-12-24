@@ -1,4 +1,4 @@
-name: Hello World Workflow
+name: Hello World Workflow  #workflow name
 on: [push] # Triggers the workflow on every push to the repository
 
 

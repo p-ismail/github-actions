@@ -1,0 +1,12 @@
+name: Triggers  #workflow name
+on: workflow_dispatch
+#[push] # Triggers the workflow on every push to the repository
+
+
+jobs:
+  # Job name
+  say-hello:
+    runs-on: ubuntu-latest # Github hosted runners
+    steps:
+      - name: manual dispatch
+        run: echo "manually dispatch" # The command to execute
