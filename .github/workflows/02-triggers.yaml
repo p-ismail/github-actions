@@ -5,7 +5,7 @@ on: workflow_dispatch
 
 jobs:
   # Job name
-  say-hello:
+  trigger:
     runs-on: ubuntu-latest # Github hosted runners
     steps:
       - name: manual dispatch
