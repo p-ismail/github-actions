@@ -1,5 +1,9 @@
 name: Triggers  #workflow name
-on: workflow_dispatch
+on:
+  push:
+    branches:
+      - 'main'
+# workflow_dispatch
 #[push] # Triggers the workflow on every push to the repository
 
 
@@ -8,5 +12,8 @@ jobs:
   trigger:
     runs-on: ubuntu-latest # Github hosted runners
     steps:
-      - name: manual dispatch
-        run: echo "manually dispatch" # The command to execute
+      # - name: manual dispatch
+      #   run: echo "manually dispatch" # The command to execute
+
+      - name: main branch push
+        run: echo "main branch push" # The command to execute
