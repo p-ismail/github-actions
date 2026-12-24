@@ -1,16 +1,11 @@
-name: Hello World
+name: Hello World Workflow
+on: [push] # Triggers the workflow on every push to the repository
 
-# Controls when the workflow will run
-on:
-  push:
-    branches: [ "main" ]
-  workflow_dispatch: # Allows you to run this workflow manually from the Actions tab
 
 jobs:
-  greet:
-    # The type of virtual machine runner to use
-    runs-on: ubuntu-latest
-
+  # Job name
+  say-hello:
+    runs-on: ubuntu-latest # Github hosted runners
     steps:
-      - name: Print greeting
-        run: echo "Hello, World!
+      - name: Greet the world
+        run: echo "Hello, World!" # The command to execute
